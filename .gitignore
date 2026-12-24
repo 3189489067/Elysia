@@ -1,0 +1,14 @@
+# Visual Studio 编译产物
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+*.recipe
+.vs/
+*.user
